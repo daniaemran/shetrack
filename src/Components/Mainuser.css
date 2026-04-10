@@ -1,0 +1,83 @@
+.img img {
+    height: 200px;
+    animation: shyWave 1.5s infinite ease-in-out;
+   
+}
+
+@keyframes shyWave {
+    0% { transform: translate(0, 0) scale(1); }
+    25% { transform: translate(-5px, -5px) scale(1.05); }
+    50% { transform: translate(5px, -3px) scale(1.05); }
+    75% { transform: translate(-3px, 2px) scale(1); }
+    100% { transform: translate(0, 0) scale(1); }
+}
+
+@media (max-width: 768px) {
+    .img img {
+        height: 150px;
+    }
+}
+
+@media (max-width: 480px) {
+    .img img {
+        height: 120px;
+    }
+}
+.welcome-funny {
+    text-align: center;
+    padding: 20px;
+}
+
+.wcontainer {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    min-height: 60vh;
+    align-items: center;
+}
+
+.welcome-funny h1 {
+    color: #d7337a;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.welcome-funny p {
+    color: #555;
+    font-size: 16px;
+    font-style: italic;
+}
+
+
+
+@media (max-width: 768px) {
+    .welcome-funny h1 {
+        font-size: 24px;
+    }
+    .welcome-funny p {
+        font-size: 14px;
+    }
+    .img img {
+        height: 150px;
+    }
+    .wcontainer {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .welcome-funny h1 {
+        font-size: 20px;
+    }
+    .welcome-funny p {
+        font-size: 12px;
+    }
+    .img img {
+        height: 120px;
+    }
+    .wcontainer {
+        flex-direction: column;
+        align-items: center;
+    }
+}

@@ -1,0 +1,70 @@
+.adminprofile {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.adminprofile .image {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.adminprofile .image img {
+ height: 120px;
+}
+
+.admintable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.admintable td {
+    border: 1px solid #ccc;
+    padding: 10px 12px;
+}
+
+.admintable td:first-child {
+    font-weight: 600;
+    width: 40%;
+}
+
+button {
+    padding: 8px 16px;
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+
+
+@media (max-width: 768px) {
+    .adminprofile {
+        max-width: 90%;
+    }
+
+    .admintable td {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    button {
+        padding: 6px 12px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .adminprofile .image img {
+       height: 90px;
+    }
+
+    .admintable td {
+        padding: 6px;
+        font-size: 13px;
+    }
+
+    button {
+        padding: 6px 10px;
+        font-size: 13px;
+    }
+}

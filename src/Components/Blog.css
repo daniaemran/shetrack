@@ -1,0 +1,33 @@
+.girl {
+  height: 350px;
+  animation: float 3s ease-in-out infinite;
+  margin: 0 auto; 
+  display: block;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+@media (max-width: 1024px) {
+  .girl {
+    height: 300px;
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .girl {
+    height: 250px;
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .girl {
+    height: 180px;
+    margin-inline: auto;
+  }
+}

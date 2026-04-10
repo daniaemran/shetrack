@@ -1,0 +1,29 @@
+.icontainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-inline: 30%;
+}
+
+@media (max-width: 1024px) {
+    .icontainer {
+        margin-inline: 20%;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .icontainer {
+        margin-inline: 10%;
+        gap: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .icontainer {
+        margin-inline: 5%;
+        gap: 10px;
+    }
+}

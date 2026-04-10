@@ -1,0 +1,55 @@
+.Adminnav {
+  min-height: 16vh;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.Adminnav li {
+  list-style: none;
+  font-weight: 500;
+  color: #d7337a;
+  padding: 10px 15px;
+  border: 2px solid #d7337a;
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+
+.Adminnav li:hover {
+  background: #ff82b2;
+  color: white;
+}
+
+.Adminnav a {
+  text-decoration: none;
+  color: inherit;
+}
+
+@media (max-width: 768px) {
+  .Adminnav {
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    min-height: auto;
+    padding: 15px 0;
+  }
+
+  .Adminnav li {
+    width: 60%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .Adminnav {
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px 0;
+  }
+
+  .Adminnav li {
+    width: 80%;
+    text-align: center;
+    padding: 12px 0;
+  }
+}

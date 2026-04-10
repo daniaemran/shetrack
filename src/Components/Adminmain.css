@@ -1,0 +1,67 @@
+.adminwelcome {
+    text-align: center;
+    padding: 20px;
+}
+
+.wcontainer {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.adminwelcome h1 {
+    color: #d7337a;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.adminwelcome p {
+    color: #555;
+    font-size: 16px;
+    font-style: italic;
+}
+
+@keyframes shake {
+  0% { transform: translate(0, 0) rotate(0deg); }
+  25% { transform: translate(-5px, 0) rotate(-10deg); }
+  50% { transform: translate(5px, 0) rotate(10deg); }
+  75% { transform: translate(-5px, 0) rotate(-10deg); }
+  100% { transform: translate(0, 0) rotate(0deg); }
+}
+
+.img1 img {
+    height: 200px;
+    animation: shake 0.5s infinite;
+}
+
+@media (max-width: 768px) {
+    .adminwelcome h1 {
+        font-size: 24px;
+    }
+    .adminwelcome p {
+        font-size: 14px;
+    }
+    .image img {
+        height: 150px;
+    }
+    .wcontainer {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .adminwelcome h1 {
+        font-size: 20px;
+    }
+    .adminwelcome p {
+        font-size: 12px;
+    }
+    .image img {
+        height: 120px;
+    }
+    .wcontainer {
+        flex-direction: column;
+        align-items: center;
+    }
+}

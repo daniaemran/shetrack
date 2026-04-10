@@ -1,0 +1,34 @@
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Baloo 2', cursive;
+  color: #A84C6F;     /* deep mauve-pink */
+}
+
+/* Body Text */
+body, p, span, li, a {
+  font-family: 'Poppins', sans-serif;
+  color: #B45C86;     /* soft mauve-pink */
+}
+
+/* Buttons */
+button {
+  font-family: 'Poppins', sans-serif;
+  background-color: #F8CFE3;   /* light pastel pink */
+  color: #A84C6F;              /* deep pink for text */
+  border: 2px solid #E8A9C9;   /* soft pink border */
+  padding: 10px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+
+/* Buttons hover */
+button:hover {
+  background-color: #F4B8D4;   /* slightly stronger pink */
+  color: #8D3E5E;              /* deeper mauve */
+}
+
+/* Page Background */
+body {
+  background-color: #FFE6F1;   /* pale baby pink background */
+}

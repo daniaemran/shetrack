@@ -1,0 +1,42 @@
+p{
+    color: #AA6B7B;
+}
+
+footer{
+    background-color: #FCE4EC;
+ display: flex;
+ flex-direction: column;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* img{
+    height: 50px;
+} */
+.footer-scooty {
+          /* adjust height above footer text */
+  height: 80px;           /* image size */
+  transform: translateX(-150px); /* start offscreen left */
+  animation: slideScooty 7s linear infinite;
+}
+
+@keyframes slideScooty {
+  0% {
+    transform: translateX(-150px); /* start left offscreen */
+  }
+  100% {
+    transform: translateX(100vw);  /* move across full viewport width */
+  }
+}
+.icons a {
+  color: #884A5C;      /* your dark pink theme */
+  font-size: 30px;
+  margin: 0 10px;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.icons a:hover {
+  transform: translateY(-5px);
+  color: #FF8FAB;      /* brighter pink on hover */
+}

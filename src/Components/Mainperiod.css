@@ -1,0 +1,111 @@
+.period-table {
+  width: 80%;
+  max-width: 600px;
+  border-collapse: collapse;
+  margin-top: 20px;
+ 
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.period-table th {
+  background-color: #f48fb1;
+  color: white;
+  font-size: 1.1rem;
+  padding: 12px;
+  text-align: center;
+}
+
+.period-table td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #f8bbd0;
+  font-size: 1rem;
+}
+
+.period-table tr:nth-child(even) {
+  background-color: #ffe6f0;
+}
+
+.period-table tr:hover {
+  background-color: #ffb6c1;
+  transition: 0.3s;
+}
+
+.mainperiod {
+  padding: 20px;
+  width: 90%;
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 15px;
+  margin: auto;
+}
+
+.startdate,
+.averagecycle,
+.averageperiod {
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+input[type="date"],
+input[type="number"] {
+  padding: 8px 10px;
+  font-size: 1rem;
+  border: 1px solid #f48fb1;
+  border-radius: 5px;
+  outline: none;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #f48fb1;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #ff80ab;
+}
+
+@media screen and (max-width: 768px) {
+  .period-table {
+    width: 95%;
+    font-size: 0.9rem;
+  }
+  .mainperiod {
+    padding: 15px;
+    gap: 10px;
+  }
+  input[type="date"],
+  input[type="number"] {
+    font-size: 0.9rem;
+    padding: 6px 8px;
+  }
+  button {
+    font-size: 0.9rem;
+    padding: 8px 16px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .period-table th,
+  .period-table td {
+    padding: 6px;
+    font-size: 0.8rem;
+  }
+  .mainperiod {
+    width: 95%;
+  }
+}

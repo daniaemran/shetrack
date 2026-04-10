@@ -1,0 +1,99 @@
+.girl {
+  height: 300px;
+   animation: float 3s ease-in-out infinite;
+}
+.mainsignup{
+  min-height: 100vh;
+}
+.one,
+.four {
+  display: flex;
+  gap: 5px;
+
+}
+
+.mainsignup {
+   
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+.formsignup {
+  display: flex;
+  flex-direction: column; 
+  width: 50%;
+  gap: 8px;
+  background-color: rgba(255, 192, 203, 0.47);
+  padding: 30px;
+  border-radius: 50px;
+  border-color: #d7337a;
+  border-style: solid;
+  margin-top: 100px;
+}
+
+
+
+@media (max-width: 1024px) {
+  .mainsignup {
+    gap: 30px;
+    height: auto;
+    padding: 30px 0;
+    margin: 10px;
+  }
+.one,.four{
+    flex-direction: column;
+}
+  .girl
+   {
+    height: 200px;
+  }
+}
+
+@media (max-width: 768px) {
+  .mainsignup {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+    height: auto;
+  }
+
+  .girl {
+    height: 180px;
+  }
+
+  .formsignup {
+    width: 90%;
+    padding: 20px;
+    border-radius: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .girl {
+    height: 120px;
+  }
+
+  .formsignup {
+    width: 100%;
+    padding: 15px;
+    border-radius: 20px;
+  }
+
+  .one,
+  .four {
+    flex-direction: column;
+    gap: 3px;
+  }
+}
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+.formsignup p {
+  min-height: 20px; /* reserve space for any <p> inside form */
+  margin: 0;
+}
