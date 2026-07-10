@@ -104,96 +104,75 @@ Admins have extended permissions beyond normal users.
 ---
 
 ## 📁 Project Structure
+```text
 my-react-app/
 │
-├── node_modules/
-├── public/
+├── public/                          # Static assets
 │   ├── vite.svg
-│   └── ...other public files
+│   └── ...
 │
 ├── src/
-│   ├── assets/
 │   │
-│   ├── Components/
-│   │   ├── Addblogs.css
-│   │   ├── Addblogs.jsx
-│   │   ├── Addmentalblog.jsx
-│   │   ├── Addmentalblog.css
-│   │   ├── Addskinblog.jsx
-│   │   ├── Admininfo.css
-│   │   ├── Admininfo.jsx
-│   │   ├── Adminmain.css
-│   │   ├── Adminmain.jsx
-│   │   ├── Adminnavbar.css
-│   │   ├── Adminnavbar.jsx
-│   │   ├── Blogs.css
-│   │   ├── Blogs.jsx
-│   │   ├── Blognav.css
-│   │   ├── Blognav.jsx
-│   │   ├── BMI.css
-│   │   ├── BMI.jsx
-│   │   ├── BMIPieChart.jsx
-│   │   ├── Cardblogs.jsx
-│   │   ├── Chartuser.jsx
-│   │   ├── Editblogs.css
-│   │   ├── Editblogs.jsx
-│   │   ├── Footer.css
-│   │   ├── Footer.jsx
-│   │   ├── HomeContent.css
-│   │   ├── HomeContent.jsx
-│   │   ├── Infouser.css
-│   │   ├── Infouser.jsx
-│   │   ├── LoginUserInfo.jsx
-│   │   ├── Maingoin.css
-│   │   ├── Maingoin.jsx
-│   │   ├── Maimore.css
-│   │   ├── Maimore.jsx
-│   │   ├── Mainperiod.css
-│   │   ├── Mainperiod.jsx
-│   │   ├── Mainsuggest.css
-│   │   ├── Mainsuggest.jsx
-│   │   ├── Menstrualhealth.jsx
-│   │   ├── Mentalhealth.jsx
-│   │   ├── Navbar.css
-│   │   ├── Navbar.jsx
-│   │   ├── PeriodGraph.jsx
-│   │   ├── Queries.css
-│   │   ├── Queries.jsx
-│   │   ├── SignupuserInfo.jsx
-│   │   ├── Skincare.jsx
-│   │   ├── Userinfo.css
-│   │   ├── Userinfoquery.jsx
-│   │   ├── Usernav.css
-│   │   ├── Usernav.jsx
-│   │   ├── Watertracker.css
-│   │   ├── Watertracker.jsx
-│   │   ├── Wellnessfood.css
-│   │   ├── Wellnessfoodnav.jsx
+│   ├── assets/                      # Images, icons, and other assets
 │   │
-│   ├── Pages/
-│   │   ├── About.jsx
-│   │   ├── Admin.jsx
-│   │   ├── Blogs.jsx
-│   │   ├── Home.jsx
-│   │   ├── Login.css
-│   │   ├── Login.jsx
-│   │   ├── MoodTracker.jsx
-│   │   ├── Periodtracker.jsx
-│   │   ├── Signup.jsx
-│   │   ├── User.jsx
+│   ├── Components/                  # Reusable React components
+│   │   ├── Addblogs.jsx             # Add blog interface
+│   │   ├── Addmentalblog.jsx        # Add mental health blog
+│   │   ├── Addskinblog.jsx          # Add skincare blog
+│   │   ├── Admininfo.jsx            # Admin profile information
+│   │   ├── Adminmain.jsx            # Admin dashboard
+│   │   ├── Adminnavbar.jsx          # Admin navigation bar
+│   │   ├── Blogs.jsx                # Blog listing component
+│   │   ├── Blognav.jsx              # Blog navigation
+│   │   ├── BMI.jsx                  # BMI calculator
+│   │   ├── BMIPieChart.jsx          # BMI visualization chart
+│   │   ├── Cardblogs.jsx            # Blog card component
+│   │   ├── Chartuser.jsx            # User analytics charts
+│   │   ├── Editblogs.jsx            # Edit existing blogs
+│   │   ├── Footer.jsx               # Application footer
+│   │   ├── HomeContent.jsx          # Homepage content
+│   │   ├── Infouser.jsx             # User information display
+│   │   ├── LoginUserInfo.jsx        # Logged-in user details
+│   │   ├── Maingoin.jsx             # Main landing section
+│   │   ├── Maimore.jsx              # Additional homepage content
+│   │   ├── Mainperiod.jsx           # Period tracking section
+│   │   ├── Mainsuggest.jsx          # Health suggestions
+│   │   ├── Menstrualhealth.jsx      # Menstrual health content
+│   │   ├── Mentalhealth.jsx         # Mental health resources
+│   │   ├── Navbar.jsx               # Main navigation bar
+│   │   ├── PeriodGraph.jsx          # Menstrual cycle visualization
+│   │   ├── Queries.jsx              # User queries management
+│   │   ├── SignupuserInfo.jsx       # User registration details
+│   │   ├── Skincare.jsx             # Skincare recommendations
+│   │   ├── Userinfoquery.jsx        # User profile information
+│   │   ├── Usernav.jsx              # User navigation bar
+│   │   ├── Watertracker.jsx         # Daily water intake tracker
+│   │   └── Wellnessfoodnav.jsx      # Nutrition & wellness section
 │   │
+│   ├── Pages/                       # Application pages
+│   │   ├── About.jsx                # About page
+│   │   ├── Admin.jsx                # Admin portal
+│   │   ├── Blogs.jsx                # Blogs page
+│   │   ├── Home.jsx                 # Landing page
+│   │   ├── Login.jsx                # User login
+│   │   ├── MoodTracker.jsx          # Mood tracking page
+│   │   ├── Periodtracker.jsx        # Period tracker page
+│   │   ├── Signup.jsx               # User registration
+│   │   └── User.jsx                 # User dashboard
+│   │
+│   ├── App.jsx                      # Root React component
+│   ├── main.jsx                     # Application entry point
 │   ├── App.css
-│   ├── App.jsx
-│   ├── index.css
-│   ├── main.jsx
+│   └── index.css
 │
-├── index.html
-├── package.json
-├── package-lock.json
-├── vite.config.js
-├── README.md
-├── eslint.config.js
-└── .gitignore
+├── index.html                       # HTML entry template
+├── package.json                     # Project metadata & dependencies
+├── package-lock.json                # Dependency lock file
+├── vite.config.js                   # Vite configuration
+├── eslint.config.js                 # ESLint configuration
+├── README.md                        # Project documentation
+└── .gitignore                       # Ignored files and folders
+```
 
 ### Install Dependencies
 - install npm
